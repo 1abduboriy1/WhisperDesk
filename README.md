@@ -2,7 +2,6 @@
 
 A fully offline, real-time speech-to-text dictation tool built in Python. WhisperDesk captures audio from your microphone and transcribes it directly to the terminal using local ML models (zero cloud dependencies). 
 
-**Build Time:** ~60-90 minutes  
 **Tech Stack:** `faster-whisper` (Primary), `ollama` (Fallback), `pyaudio`, `threading`, `numpy`.
 
 ## ⚙️ Setup Instructions
